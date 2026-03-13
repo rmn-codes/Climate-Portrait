@@ -1,0 +1,410 @@
+:root {
+  --bg-deep: #041018;
+  --bg-blue: #11293a;
+  --bg-red: #4c1620;
+  --panel-bg: rgba(7, 17, 24, 0.78);
+  --panel-border: rgba(227, 234, 240, 0.09);
+  --text-main: #ecf2f6;
+  --text-soft: rgba(236, 242, 246, 0.72);
+  --text-faint: rgba(236, 242, 246, 0.5);
+  --accent-blue: #8fb4df;
+  --accent-red: #d36b6b;
+  --accent-ice: #f6f2e8;
+  --shadow-strong: 0 20px 70px rgba(0, 0, 0, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text-main);
+  font-family: "Aptos", "Segoe UI Variable", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(118, 167, 220, 0.18), transparent 28%),
+    radial-gradient(circle at 82% 28%, rgba(198, 79, 79, 0.2), transparent 30%),
+    linear-gradient(140deg, var(--bg-deep), var(--bg-blue) 46%, #12080d 66%, var(--bg-red));
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  opacity: 0.18;
+}
+
+.app-shell {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 360px);
+  min-height: 100vh;
+}
+
+.scene-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#scene {
+  display: block;
+  width: 100%;
+  height: 100vh;
+  cursor: crosshair;
+}
+
+.scene-overlay {
+  position: absolute;
+  left: clamp(24px, 4vw, 56px);
+  bottom: clamp(28px, 6vh, 60px);
+  max-width: 520px;
+  padding: 22px 24px 24px;
+  border: 1px solid rgba(236, 242, 246, 0.12);
+  background: linear-gradient(180deg, rgba(5, 10, 16, 0.15), rgba(5, 10, 16, 0.58));
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-strong);
+  animation: rise-in 700ms ease;
+}
+
+.scene-kicker,
+.panel-eyebrow {
+  margin: 0 0 10px;
+  color: var(--text-faint);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.scene-title,
+.panel-header h2 {
+  margin: 0;
+  font-family: "Bahnschrift", "Aptos Display", "Aptos", sans-serif;
+  font-size: clamp(2rem, 3.4vw, 3.6rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+}
+
+.scene-body,
+.panel-copy,
+.state-copy,
+.metric-label,
+.field-label,
+.field-help,
+.participant-meta {
+  color: var(--text-soft);
+}
+
+.scene-body {
+  max-width: 38ch;
+  margin: 14px 0 0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.control-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 100vh;
+  padding: 24px;
+  border-left: 1px solid var(--panel-border);
+  background:
+    linear-gradient(180deg, rgba(7, 17, 24, 0.88), rgba(7, 17, 24, 0.64)),
+    radial-gradient(circle at top left, rgba(143, 180, 223, 0.12), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(211, 107, 107, 0.12), transparent 38%);
+  backdrop-filter: blur(16px);
+}
+
+.panel-block {
+  padding: 18px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel-bg);
+  box-shadow: var(--shadow-strong);
+}
+
+.panel-header h2 {
+  font-size: 2rem;
+}
+
+.panel-copy {
+  margin: 14px 0 0;
+  line-height: 1.5;
+}
+
+.tracker-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.tracker-label {
+  margin-bottom: 6px;
+}
+
+.tracker-status {
+  margin: 0;
+  color: var(--text-soft);
+  line-height: 1.45;
+}
+
+.tracker-preview {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  border: 1px solid rgba(236, 242, 246, 0.1);
+  background: rgba(255, 255, 255, 0.02);
+  image-rendering: pixelated;
+  aspect-ratio: 4 / 3;
+  transform: scaleX(-1);
+}
+
+.state-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.state-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 92px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(236, 242, 246, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--accent-ice);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.state-chip[data-state="IDLE"] {
+  border-color: rgba(143, 180, 223, 0.22);
+}
+
+.state-chip[data-state="PRESENCE"],
+.state-chip[data-state="IDENTITY_PENDING"] {
+  border-color: rgba(143, 180, 223, 0.42);
+  background: rgba(143, 180, 223, 0.12);
+}
+
+.state-chip[data-state="REVEAL"],
+.state-chip[data-state="DISPLAY"] {
+  border-color: rgba(211, 107, 107, 0.44);
+  background: rgba(211, 107, 107, 0.13);
+}
+
+.state-chip[data-state="RESET"] {
+  border-color: rgba(246, 242, 232, 0.24);
+  background: rgba(246, 242, 232, 0.08);
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.86rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.field-help {
+  margin: 0 0 12px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.field-input,
+input[type="range"] {
+  width: 100%;
+}
+
+.field-input {
+  padding: 12px 14px;
+  border: 1px solid rgba(236, 242, 246, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-main);
+  font: inherit;
+}
+
+.field-input:focus {
+  outline: 2px solid rgba(143, 180, 223, 0.34);
+  outline-offset: 0;
+}
+
+.participant-list {
+  display: grid;
+  gap: 10px;
+  max-height: min(40vh, 460px);
+  margin-top: 14px;
+  overflow: auto;
+}
+
+.inline-action-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.participant-button {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(236, 242, 246, 0.1);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.05));
+  color: inherit;
+  text-align: left;
+  transition: transform 140ms ease, border-color 140ms ease, background 200ms ease;
+}
+
+.participant-button:hover,
+.participant-button:focus-visible {
+  transform: translateY(-1px);
+  border-color: rgba(143, 180, 223, 0.42);
+}
+
+.participant-button.is-selected {
+  border-color: rgba(211, 107, 107, 0.58);
+  background: linear-gradient(135deg, rgba(211, 107, 107, 0.12), rgba(143, 180, 223, 0.08));
+}
+
+.participant-name {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.participant-meta {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  padding: 11px 12px;
+  border: 1px solid rgba(236, 242, 246, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-main);
+  font: inherit;
+}
+
+button:hover,
+button:focus-visible {
+  border-color: rgba(143, 180, 223, 0.4);
+  background: rgba(143, 180, 223, 0.08);
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: var(--text-soft);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.metric {
+  padding: 12px;
+  border: 1px solid rgba(236, 242, 246, 0.09);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.metric-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.metric strong {
+  font-family: "Bahnschrift", "Aptos Display", "Aptos", sans-serif;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1080px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .control-panel {
+    min-height: auto;
+    border-left: none;
+    border-top: 1px solid var(--panel-border);
+  }
+
+  #scene {
+    height: 68vh;
+  }
+
+  .scene-overlay {
+    right: 20px;
+    max-width: min(520px, calc(100vw - 40px));
+  }
+}
+
+@media (max-width: 720px) {
+  .control-panel {
+    padding: 16px;
+  }
+
+  .tracker-header,
+  .button-row,
+  .inline-action-row,
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tracker-header {
+    display: grid;
+  }
+
+  .scene-overlay {
+    left: 16px;
+    right: 16px;
+    bottom: 18px;
+    padding: 18px;
+  }
+}

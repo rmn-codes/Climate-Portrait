@@ -1,0 +1,60 @@
+{
+  "display": {
+    "width": 3840,
+    "height": 2160,
+    "fullscreen": false,
+    "target_fps": 60
+  },
+  "timing": {
+    "presence_debounce_ms": 500,
+    "identity_prompt_delay_ms": 1500,
+    "reveal_duration_ms": 3200,
+    "display_hold_ms": 5000,
+    "reset_duration_ms": 2600
+  },
+  "particles": {
+    "count": 10000,
+    "min_size": 0.85,
+    "max_size": 4.2,
+    "noise_amplitude": 0.16,
+    "tracking_influence": 0.22,
+    "stillness_order_gain": 0.72,
+    "stripe_lane_count": 42,
+    "silhouette_rows": 88,
+    "reveal_snap_strength": 0.92,
+    "lane_jitter": 0.12,
+    "grid_columns": 125,
+    "grid_rows": 80,
+    "ambient_floor": 0.08,
+    "stripe_dot_scale": 0.62,
+    "live_motion_strength": 1.72,
+    "tracking_motion_strength": 1.18,
+    "live_color_strength": 1.28,
+    "background_motion_strength": 2.55,
+    "coalesce_strength": 1.3,
+    "diagram_motion_strength": 2.1,
+    "diagram_dissipate_strength": 1.22,
+    "diagram_settle_strength": 0.92
+  },
+  "tracking": {
+    "presence_timeout_ms": 2200,
+    "camera": {
+      "auto_start": true,
+      "ideal_width": 640,
+      "ideal_height": 480,
+      "facing_mode": "user",
+      "sample_width": 240,
+      "sample_height": 180,
+      "sample_interval_ms": 66,
+      "difference_threshold": 22,
+      "motion_gain": 4.8,
+      "min_active_ratio": 0.01,
+      "min_silhouette_ratio": 0.018,
+      "background_keep": 0.965,
+      "foreground_keep": 0.992,
+      "silhouette_decay": 0.93,
+      "silhouette_threshold": 0.14,
+      "mirror_x": true
+    }
+  }
+}

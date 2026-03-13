@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stripes of Origin Prototype</title>
+    <link rel="stylesheet" href="./app/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <main class="scene-shell" id="scene-shell" aria-label="Interactive visualization">
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <div class="scene-overlay">
+          <p class="scene-kicker" data-scene-kicker>Ambient field</p>
+          <h1 class="scene-title" data-scene-title>Awaiting presence</h1>
+          <p class="scene-body" data-scene-body>
+            Camera tracking will auto-start when available. Pointer fallback stays available for testing.
+          </p>
+        </div>
+      </main>
+
+      <aside class="control-panel" aria-label="Prototype controls">
+        <div class="panel-block panel-header">
+          <p class="panel-eyebrow">Stripes of Origin</p>
+          <h2>Prototype console</h2>
+          <p class="panel-copy" data-system-message>
+            Booting local renderer and preloading stripe palettes.
+          </p>
+        </div>
+
+        <div class="panel-block">
+          <div class="state-row">
+            <span class="state-chip" data-state-chip>IDLE</span>
+            <span class="state-copy" data-runtime-copy>Field resting in ambient mode.</span>
+          </div>
+        </div>
+
+        <div class="panel-block">
+          <label class="field-label" for="event-claim-code">Event claim code</label>
+          <p class="field-help">
+            Simulate the QR pre-consent flow by entering an event code from the consent seed file.
+          </p>
+          <div class="inline-action-row">
+            <input id="event-claim-code" class="field-input" type="text" placeholder="Example: A1C9F2">
+            <button id="claim-entry-code" type="button">Load claim</button>
+          </div>
+        </div>
+
+        <div class="panel-block">
+          <label class="field-label" for="participant-search">Operator fallback roster</label>
+          <p class="field-help">
+            Keep this hidden from the public display. It remains available while event verification is being tuned.
+          </p>
+          <input id="participant-search" class="field-input" type="search" placeholder="Search roster">
+          <div class="participant-list" id="participant-list"></div>
+          <div class="button-row">
+            <button id="clear-selection" type="button">Clear selection</button>
+            <button id="force-reset" type="button">Reset interaction</button>
+          </div>
+        </div>
+
+        <div class="panel-block">
+          <div class="tracker-header">
+            <div>
+              <span class="field-label tracker-label">Tracking feed</span>
+              <p class="tracker-status" data-tracker-status>
+                Camera ready. Auto-start will be attempted; pointer fallback stays available.
+              </p>
+            </div>
+            <button id="toggle-camera" type="button">Enable camera</button>
+          </div>
+          <canvas id="tracker-preview" class="tracker-preview" width="160" height="120"></canvas>
+        </div>
+
+        <div class="panel-block">
+          <label class="toggle-row" for="presence-lock">
+            <input id="presence-lock" type="checkbox">
+            <span>Lock simulated presence</span>
+          </label>
+
+          <label class="toggle-row" for="pointer-tracking">
+            <input id="pointer-tracking" type="checkbox" checked>
+            <span>Use pointer as tracker</span>
+          </label>
+
+          <label class="field-label" for="distance-range">Proximity</label>
+          <input id="distance-range" type="range" min="0.2" max="1" step="0.01" value="0.58">
+        </div>
+
+        <div class="panel-block metrics-grid" aria-live="polite">
+          <div class="metric">
+            <span class="metric-label">Tracker</span>
+            <strong data-metric-source>Idle</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Presence</span>
+            <strong data-metric-presence>No</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Velocity</span>
+            <strong data-metric-velocity>0.00</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Dwell</span>
+            <strong data-metric-dwell>0.0s</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Selected</span>
+            <strong data-metric-selected>None</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Identity</span>
+            <strong data-metric-identity-source>None</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Confidence</span>
+            <strong data-metric-confidence>0.00</strong>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script type="module" src="./app/main.js"></script>
+  </body>
+</html>

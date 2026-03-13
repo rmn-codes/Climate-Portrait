@@ -1,0 +1,112 @@
+[
+  {
+    "person_id": "person_001",
+    "display_name": "Avery Chen",
+    "consent_enabled": true,
+    "place_label": "Amsterdam, Netherlands",
+    "place_type": "city",
+    "latitude": 52.3676,
+    "longitude": 4.9041,
+    "stripe_asset_path": "./assets/stripes/amsterdam_nl.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_002",
+    "display_name": "Maya Ortiz",
+    "consent_enabled": true,
+    "place_label": "Miami, United States",
+    "place_type": "city",
+    "latitude": 25.7617,
+    "longitude": -80.1918,
+    "stripe_asset_path": "./assets/stripes/miami_us.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_003",
+    "display_name": "Noah Ibrahim",
+    "consent_enabled": true,
+    "place_label": "Lagos, Nigeria",
+    "place_type": "city",
+    "latitude": 6.5244,
+    "longitude": 3.3792,
+    "stripe_asset_path": "./assets/stripes/lagos_ng.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_004",
+    "display_name": "Priya Rao",
+    "consent_enabled": true,
+    "place_label": "Mumbai, India",
+    "place_type": "city",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "stripe_asset_path": "./assets/stripes/mumbai_in.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_005",
+    "display_name": "Kenji Sato",
+    "consent_enabled": true,
+    "place_label": "Tokyo, Japan",
+    "place_type": "city",
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "stripe_asset_path": "./assets/stripes/tokyo_jp.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_006",
+    "display_name": "Sofia Vega",
+    "consent_enabled": true,
+    "place_label": "Santiago, Chile",
+    "place_type": "city",
+    "latitude": -33.4489,
+    "longitude": -70.6693,
+    "stripe_asset_path": "./assets/stripes/santiago_cl.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_007",
+    "display_name": "Amina Odede",
+    "consent_enabled": true,
+    "place_label": "Nairobi, Kenya",
+    "place_type": "city",
+    "latitude": -1.2921,
+    "longitude": 36.8219,
+    "stripe_asset_path": "./assets/stripes/nairobi_ke.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_008",
+    "display_name": "Jonas Einarsson",
+    "consent_enabled": true,
+    "place_label": "Reykjavik, Iceland",
+    "place_type": "city",
+    "latitude": 64.1466,
+    "longitude": -21.9426,
+    "stripe_asset_path": "./assets/stripes/reykjavik_is.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_009",
+    "display_name": "Chloe Morgan",
+    "consent_enabled": true,
+    "place_label": "Sydney, Australia",
+    "place_type": "city",
+    "latitude": -33.8688,
+    "longitude": 151.2093,
+    "stripe_asset_path": "./assets/stripes/sydney_au.svg",
+    "notes": "Seed profile"
+  },
+  {
+    "person_id": "person_010",
+    "display_name": "Elias Brooks",
+    "consent_enabled": true,
+    "place_label": "New York, United States",
+    "place_type": "city",
+    "latitude": 40.7128,
+    "longitude": -74.006,
+    "stripe_asset_path": "./assets/stripes/new_york_us.svg",
+    "notes": "Seed profile"
+  }
+]

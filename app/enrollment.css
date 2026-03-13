@@ -1,0 +1,218 @@
+:root {
+  --bg-ink: #071118;
+  --bg-blue: #133449;
+  --bg-red: #4d1721;
+  --card-bg: rgba(8, 18, 26, 0.78);
+  --card-border: rgba(239, 244, 248, 0.12);
+  --text-main: #eff4f8;
+  --text-soft: rgba(239, 244, 248, 0.72);
+  --accent-blue: #8fb4df;
+  --accent-red: #d47272;
+  --accent-cream: #f6f2e8;
+  --shadow: 0 24px 80px rgba(0, 0, 0, 0.3);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text-main);
+  font-family: "Aptos", "Segoe UI Variable", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 15% 18%, rgba(143, 180, 223, 0.22), transparent 28%),
+    radial-gradient(circle at 82% 22%, rgba(212, 114, 114, 0.2), transparent 30%),
+    linear-gradient(145deg, var(--bg-ink), var(--bg-blue) 46%, #120a0f 68%, var(--bg-red));
+}
+
+.enroll-shell {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 22px 16px 40px;
+  display: grid;
+  gap: 16px;
+}
+
+.hero-card,
+.panel-card {
+  padding: 20px;
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: rgba(239, 244, 248, 0.54);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: "Bahnschrift", "Aptos Display", "Aptos", sans-serif;
+  letter-spacing: -0.04em;
+}
+
+h1 {
+  font-size: clamp(2rem, 9vw, 3.3rem);
+  line-height: 0.94;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 6vw, 2.25rem);
+  line-height: 0.98;
+}
+
+.hero-copy,
+.field-label,
+.selected-meta,
+.consent-copy,
+.success-copy {
+  color: var(--text-soft);
+}
+
+.hero-copy {
+  margin: 14px 0 0;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.origin-chip {
+  display: inline-flex;
+  width: fit-content;
+  margin: 16px 0 0;
+  padding: 10px 12px;
+  border: 1px solid rgba(143, 180, 223, 0.24);
+  background: rgba(143, 180, 223, 0.12);
+  color: var(--accent-cream);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  word-break: break-all;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.field-input {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid rgba(239, 244, 248, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-main);
+  font: inherit;
+}
+
+.field-input:focus {
+  outline: 2px solid rgba(143, 180, 223, 0.34);
+  outline-offset: 0;
+}
+
+.guest-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.guest-button,
+button {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(239, 244, 248, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  text-align: left;
+  font: inherit;
+}
+
+.guest-button.is-selected {
+  border-color: rgba(212, 114, 114, 0.54);
+  background: linear-gradient(135deg, rgba(212, 114, 114, 0.12), rgba(143, 180, 223, 0.08));
+}
+
+.guest-name {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.guest-meta {
+  display: block;
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.selected-meta {
+  margin: 10px 0 0;
+  line-height: 1.45;
+}
+
+.consent-copy {
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid rgba(239, 244, 248, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.consent-copy p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.consent-copy p + p {
+  margin-top: 10px;
+}
+
+.consent-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  color: var(--text-soft);
+  line-height: 1.45;
+}
+
+.code-block {
+  display: grid;
+  gap: 6px;
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid rgba(143, 180, 223, 0.24);
+  background: rgba(143, 180, 223, 0.08);
+}
+
+.code-label {
+  color: rgba(239, 244, 248, 0.64);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.code-block strong {
+  font-family: "Bahnschrift", "Aptos Display", "Aptos", sans-serif;
+  font-size: clamp(1.6rem, 8vw, 2.4rem);
+  letter-spacing: 0.12em;
+}
+
+.success-copy {
+  margin: 0 0 14px;
+  line-height: 1.55;
+}

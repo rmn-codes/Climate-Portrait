@@ -1,0 +1,122 @@
+[
+  {
+    "consent_id": "consent_001",
+    "person_id": "person_001",
+    "event_id": "launch_party_2026",
+    "entry_code": "A1C9F2",
+    "consented_at": "2026-03-13T18:15:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_001",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_002",
+    "person_id": "person_002",
+    "event_id": "launch_party_2026",
+    "entry_code": "B4M7Q1",
+    "consented_at": "2026-03-13T18:18:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_002",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_003",
+    "person_id": "person_003",
+    "event_id": "launch_party_2026",
+    "entry_code": "C8N2L5",
+    "consented_at": "2026-03-13T18:20:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_003",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_004",
+    "person_id": "person_004",
+    "event_id": "launch_party_2026",
+    "entry_code": "D3R8K6",
+    "consented_at": "2026-03-13T18:21:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_004",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_005",
+    "person_id": "person_005",
+    "event_id": "launch_party_2026",
+    "entry_code": "E6T4X9",
+    "consented_at": "2026-03-13T18:23:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_005",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_006",
+    "person_id": "person_006",
+    "event_id": "launch_party_2026",
+    "entry_code": "F7Y5P3",
+    "consented_at": "2026-03-13T18:25:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_006",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_007",
+    "person_id": "person_007",
+    "event_id": "launch_party_2026",
+    "entry_code": "G2V6N8",
+    "consented_at": "2026-03-13T18:27:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_007",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_008",
+    "person_id": "person_008",
+    "event_id": "launch_party_2026",
+    "entry_code": "H5W1C7",
+    "consented_at": "2026-03-13T18:28:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_008",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_009",
+    "person_id": "person_009",
+    "event_id": "launch_party_2026",
+    "entry_code": "J9S4D2",
+    "consented_at": "2026-03-13T18:30:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_009",
+    "revoked": false
+  },
+  {
+    "consent_id": "consent_010",
+    "person_id": "person_010",
+    "event_id": "launch_party_2026",
+    "entry_code": "K1Z8M4",
+    "consented_at": "2026-03-13T18:33:00-04:00",
+    "expires_at": "2026-12-31T23:59:59-05:00",
+    "verification_status": "ENROLLED",
+    "verification_mode": "face_template",
+    "template_id": "tmpl_person_010",
+    "revoked": false
+  }
+]

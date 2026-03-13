@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stripes of Origin Entry</title>
+    <link rel="stylesheet" href="./app/enrollment.css">
+  </head>
+  <body>
+    <main class="enroll-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Entry Flow</p>
+        <h1>Consent check-in for tonight's installation</h1>
+        <p class="hero-copy">
+          This page is served from the local event machine. Your phone and the artwork can stay on the same office network.
+        </p>
+        <p class="origin-chip" data-origin-chip>Loading local address...</p>
+      </section>
+
+      <section class="panel-card">
+        <label class="field-label" for="guest-search">Find your name</label>
+        <input id="guest-search" class="field-input" type="search" placeholder="Search guest roster">
+        <div id="guest-list" class="guest-list" aria-live="polite"></div>
+      </section>
+
+      <section class="panel-card selection-card" id="selection-card" hidden>
+        <p class="eyebrow">Selected guest</p>
+        <h2 id="selected-name">Guest name</h2>
+        <p class="selected-meta" id="selected-place">Place label</p>
+        <div class="consent-copy">
+          <p>You are opting into a single-event interaction.</p>
+          <p>Your identity binding stays local to this event setup and should be deleted after the party.</p>
+          <p>The public display tracks movement for interaction, but should not identify guests who have not opted in.</p>
+        </div>
+
+        <label class="consent-row" for="consent-check">
+          <input id="consent-check" type="checkbox">
+          <span>I consent to this event-only enrollment.</span>
+        </label>
+
+        <button id="confirm-enrollment" type="button">Confirm event enrollment</button>
+      </section>
+
+      <section class="panel-card success-card" id="success-card" hidden>
+        <p class="eyebrow">Enrollment ready</p>
+        <h2 id="success-name">You're checked in</h2>
+        <p class="selected-meta" id="success-place">Place label</p>
+
+        <div class="code-block">
+          <span class="code-label">Entry code</span>
+          <strong id="success-code">------</strong>
+        </div>
+
+        <p class="success-copy" id="success-message">
+          For the current prototype, this code can be used in the operator console while we finish the automatic verifier.
+        </p>
+
+        <button id="copy-code" type="button">Copy code</button>
+      </section>
+    </main>
+
+    <script type="module" src="./app/enrollment.js"></script>
+  </body>
+</html>
